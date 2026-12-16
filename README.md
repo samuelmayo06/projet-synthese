@@ -65,7 +65,7 @@ Format: Les séries sont le format qui interpelle et intéresse le plus les adul
 
 ## 3. La direction artistique (moodboard)
 
-![Moodboard](Moodboard projet synthèse.png)
+![Moodboard]([Moodboard projet synthèse.png](https://github.com/samuelmayo06/projet-synthese/blob/main/Moodboard%20projet%20synth%C3%A8se.png))
 
 - Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Cyberpunk futuriste/drammatique
     - Quel est le lien avec le projet? La série est basé sur un monde futuriste/dystopique et très cyberpunk
