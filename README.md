@@ -71,7 +71,8 @@ Format: Les séries sont le format qui interpelle et intéresse le plus les adul
     - Quel est le lien avec le projet? La série est basé sur un monde futuriste/dystopique et très cyberpunk
 - Typographies (au moins 2 graisses, pour le titre et le générique) : MOKOTO glitch
     - Quel est le lien avec le projet? Cette typographie représente bien l'univers cyberpunk
-- Ambiance sonore et musique : ...
+- Ambiance sonore et musique : Ambiance dystopique et futuristique
+                               Musique de la bande original du jeu Cyberpunk 2077
 
 ## 4. Le scénarimage
 
@@ -85,40 +86,32 @@ Insérez l'image ici
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Casting
+- Tâche : Scénarisation
+- Tâche : Budget
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Tournage
+- Tâche : Captation
+- Tâche : Direction des acteurs
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
-
+- Tâche : Montage vidéo et sonore
+- Tâche : Effets spéciaux et colorisation
+- Tâche : Mixage, générique et rendu final
+- 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : Diffusion
+- Tâche : Promotion
+- Tâche : Gestion des droits et archivage
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : Dépassement du budget (solution : Avoir une contingence et surveiller les finances de très prêt)
+- Risque 2 : Perte d'un acteur, etc... (solution : Avoir des options de remplacements à porté de main)
 
 ## 6. Le plan de financement
 
@@ -128,16 +121,18 @@ Insérez l'image ici
 | 2 | ... |
 | 3 | ... |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : Ajouter des teasers et des easter eggs dans le jeu Cyberpunk 2077
+ (pourquoi elle rejoint le public cible : Créer de la hype)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant :
+                                   1ère série live-action de cyberpunk 2077 
+                                   Histoire (Personnage principal sans modifications cybernétiques)
+- Ce qui le distingue de la concurrence :
+                                          Sujet est différent (corruption,prostitution,etc...)
+                                          Format (série)
+- Pourquoi il pourrait attirer des contributeurs :
+                                                   Univers de cyberpunk 2077 connu
+                                                   Expérience du studio avec des projets de séries télévisées (Cyberpunk:Edgerunners, Cyberpunk:Night City stories)
 
-## 8. Sources et crédits
-
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
-- « Titre de la musique », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
