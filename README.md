@@ -117,9 +117,9 @@ Insérez l'image ici
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | Frais de licence des diffuseurs ou platformes (Netflix,Prime video,etc...) |
+| 2 | Crédit d’impôt à la production |
+| 3 | GoFundMe ou autres |
 
 - Promotion de la campagne (1 stratégie) : Ajouter des teasers et des easter eggs dans le jeu Cyberpunk 2077
  (pourquoi elle rejoint le public cible : Créer de la hype)
